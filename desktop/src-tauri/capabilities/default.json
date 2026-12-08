@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "windows": [
+    "main",
+    "phone"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-theme"
+  ]
+}

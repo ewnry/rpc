@@ -1,0 +1,12 @@
+RPC Glassy rendering uses Backdrop 1.0.0 by Kyant (Kyant0).
+https://github.com/Kyant0/AndroidLiquidGlass
+Apache License 2.0. Copyright Kyant.
+The Glassy tab and toggle interaction structure was informed by its LiquidBottomTabs and LiquidToggle examples; RPC implementations are maintained separately.
+
+Inter font: https://github.com/rsms/inter
+Copyright the Inter Project Authors. SIL Open Font License 1.1 (Inter-OFL.txt).
+
+Apple HIG and UI Kit references are used as design references. No Apple fonts, SF Symbols assets or native Apple UI implementation are included.
+
+Cupertino Icons 2.0.0, Copyright (c) 2016 Vladimir Kharlampidi. MIT License (Cupertino-MIT.txt). Apple-style open icon set; not Apple SF Symbols.
+Material Color Utilities by Google/Android Open Source Project, Apache 2.0, through com.google.android.material:material.

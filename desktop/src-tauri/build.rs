@@ -1,0 +1,1 @@
+fn main(){if std::env::var("PROFILE").as_deref()==Ok("release"){let windows=tauri_build::WindowsAttributes::new().app_manifest(include_str!("app.manifest"));tauri_build::try_build(tauri_build::Attributes::new().windows_attributes(windows)).expect("RPC build failed");}else{tauri_build::build()}}
